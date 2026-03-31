@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>H.W</title>
+</head>
+<style>
+    body{
+        background:-webkit-repeating-linear-gradient(10deg, #f0f8ff, #f0f8ff 10px, #e6e6fa 10px, #e6e6fa 20px);
+    }
+
+    h1{
+        text-align: center;
+        text-align: center;
+        background-color: aqua;
+        color: black;
+        font-size: 50px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        padding: 15px;
+        text-decoration: underline;
+    }
+
+    h3{
+        text-align: center;
+        background-color: lightblue;
+        color: black;
+        font-size: 30px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        padding: 10px;
+    }
+
+    p{
+        text-align: center;
+        background-color: lightblue;
+        color: black;
+        font-size: 20px;
+        font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+        padding: 10px;
+    }   
+</style>
+<body>
+    <h1>Generating random numbers using a while loop condition</h1>
+    <h3>so let's start! by taking a random number for example 20</h3>
+    <h3>so let's see the numbers of numbers which are divisible and are not divisible by 2</h3>
+    <p id="number"></p>
+    <script>
+        var text = "";
+        var i = 0;
+        while (i<20){
+         if(i%2==0){
+             text +="<br>The number " + i + " is divisible by 2 <span style='color:green'>Yes</span>";
+         }else{
+             text +="<br>The number " + i + " is not divisible by 2 <span style='color:red'>No</span>";
+         }
+            i++;
+        }
+        document.getElementById("number").innerHTML = text;
+    </script>
+</body>
+</html>
